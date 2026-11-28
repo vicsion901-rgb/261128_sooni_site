@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>수니 SOONI — 세상의 모든 순위</title>
+<style>
+  :root { --brand:#ff5a7a; --brand-soft:#ffe8ee; --ink:#1d1d1f; --sub:#6b6b70; --line:#e4e4e8; --bg:#fff; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif; color:var(--ink); background:var(--bg); }
+  a { color:inherit; text-decoration:none; }
+  .wrap { max-width:1460px; margin:0 auto; padding:0 24px; }
+
+  header .top { display:flex; align-items:center; gap:32px; height:96px; }
+  .logo { font-size:34px; font-weight:900; letter-spacing:-1px; font-style:italic; }
+  .logo b { color:var(--brand); }
+  .search { flex:1; max-width:480px; display:flex; border:2px solid var(--ink); border-radius:30px; padding:10px 20px; }
+  .search input { flex:1; border:0; outline:0; font-size:15px; background:transparent; }
+  .gnb { border-top:1px solid var(--line); border-bottom:3px solid #444; }
+  .gnb .wrap { display:flex; height:60px; align-items:center; }
+  .gnb .cat { width:240px; font-weight:700; font-size:17px; border-right:1px solid var(--line); height:100%; display:flex; align-items:center; gap:12px; cursor:pointer; }
+  .gnb nav { flex:1; display:flex; justify-content:space-around; font-weight:700; font-size:17px; }
+  .gnb nav a.on { color:var(--brand); }
+
+  .hero { background:var(--brand-soft); }
+  .hero .wrap { height:140px; display:flex; align-items:center; gap:24px; }
+  .hero h1 { margin:0; font-size:48px; font-weight:900; }
+  .hero p { margin:12px 0 0; font-size:20px; color:#333; }
+  .demo-badge { display:inline-block; margin-left:12px; padding:4px 10px; border-radius:6px; background:#222; color:#fff; font-size:12px; font-weight:700; vertical-align:middle; }
+
+  .ad { border:1px dashed #bbb; background:#fafafa; color:#999; display:flex; align-items:center; justify-content:center; font-size:13px; }
+  .ad-top { height:90px; margin:24px 0; }
+
+  .crumb { margin:8px 0 16px; font-size:15px; color:var(--sub); }
+  .crumb a { color:var(--ink); font-weight:600; }
+  .crumb a:hover { color:var(--brand); }
+
+  .tabs { display:grid; grid-template-columns:repeat(6,1fr); border-top:1px solid var(--line); border-left:1px solid var(--line); border-bottom:6px solid #ddd; margin-bottom:40px; }
+  .tabs a { padding:16px 18px; border-right:1px solid var(--line); border-bottom:1px solid var(--line); font-size:17px; color:#555; }
+  .tabs a:hover { color:var(--brand); }
+  .tabs a.on { background:#f07070; color:#fff; font-weight:700; }
+
+  .grid { display:grid; grid-template-columns:repeat(4,1fr); gap:40px 28px; padding-bottom:80px; }
+  .card { position:relative; cursor:pointer; }
+  .thumb { position:relative; aspect-ratio:1; margin-left:28px; border-radius:4px; display:flex; align-items:center; justify-content:center; font-size:96px; overflow:hidden; }
+  .thumb .label { position:absolute; left:0; right:0; bottom:0; padding:12px 14px; color:#fff; font-weight:900; font-size:22px; background:linear-gradient(transparent, rgba(0,0,0,.55)); }
+  .rank { position:absolute; top:16px; left:0; z-index:2; width:62px; height:62px; border-radius:50%; background:#fff; border:2px solid #e05a5a; color:#e05a5a; font-weight:800; font-size:24px; display:flex; align-items:center; justify-content:center; }
+  .heart { position:absolute; right:0; bottom:0; width:50px; height:50px; background:#fff; display:flex; align-items:center; justify-content:center; font-size:22px; color:#bbb; }
+  .meta { text-align:center; margin-top:18px; padding-left:28px; }
+  .meta .brand { color:var(--sub); font-size:16px; }
+  .meta .name { margin-top:8px; font-size:18px; line-height:1.4; }
+  .meta .more { margin-top:8px; color:var(--brand); font-weight:700; font-size:14px; }
+  .card:hover .name { text-decoration:underline; }
+  .card.ad-card .thumb { font-size:16px; color:#999; background:#fafafa; border:1px dashed #bbb; }
+
+  .leaf { border:1px solid var(--line); border-radius:12px; padding:40px; margin-bottom:80px; text-align:center; }
+  .leaf .big { font-size:96px; }
+  .leaf h2 { font-size:32px; margin:12px 0; }
+  .leaf p { color:var(--sub); }
+
+  footer { border-top:1px solid var(--line); padding:24px 0 40px; color:var(--sub); font-size:13px; }
+
+  @media (max-width: 900px) {
+    header .top { height:auto; padding:16px 0; flex-wrap:wrap; gap:12px; }
+    .logo { font-size:26px; }
+    .search { max-width:none; flex-basis:100%; }
+    .gnb .cat { width:auto; padding-right:16px; font-size:15px; }
+    header .top { padding:16px 16px 12px; }
+    .gnb .cat { white-space:nowrap; }
+    .gnb nav { font-size:14px; overflow-x:auto; gap:16px; padding-left:16px; justify-content:flex-start; white-space:nowrap; }
+    .hero h1 { font-size:32px; } .hero p { font-size:15px; } .hero .wrap { height:110px; }
+    .tabs { grid-template-columns:repeat(3,1fr); }
+    .tabs a { font-size:14px; padding:12px; }
+    .grid { grid-template-columns:repeat(2,1fr); gap:28px 14px; }
+    .thumb { margin-left:16px; font-size:56px; } .thumb .label { font-size:15px; }
+    .rank { width:44px; height:44px; font-size:17px; top:10px; }
+    .meta { padding-left:16px; } .meta .name { font-size:15px; }
+    .heart { width:36px; height:36px; font-size:16px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="logo" href="#all">SOO<b>NI</b></a>
+    <div class="search"><input id="q" placeholder="주제, 키워드 검색 (예: 수분크림, 포카)"><span>🔍</span></div>
+  </div>
+  <div class="gnb">
+    <div class="wrap">
+      <a class="cat" href="#all">☰ 카테고리</a>
+      <nav><a class="on" href="#all">랭킹</a><a>급상승</a><a>신규 수니</a><a>테마관</a><a>기획전</a><a>이벤트</a></nav>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1 id="heroTitle">랭킹<span class="demo-badge">데모 · Claude 생성 예시</span></h1>
+      <p id="heroSub">오늘의 수니! 세상의 모든 순위</p>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+  <div class="ad ad-top">광고 영역 (728×90 / 반응형 배너)</div>
+  <div class="crumb" id="crumb"></div>
+  <div class="tabs" id="tabs"></div>
+  <div id="list"></div>
+</main>
+
+<footer>
+  <div class="wrap">수니 SOONI · 순위는 Claude가 생성한 예시이며 실제 판매량·검색량·조회수 등 지표에 근거하지 않습니다.</div>
+</footer>
+
+<script>
+// 데모 데이터: Claude 생성 예시. 배열 순서 = 표시 순위. 실제 지표 아님.
+const CATS = [
+  { id:'beauty', name:'뷰티', emoji:'💄', hue:340, topics:[
+    ['스킨케어',['토너패드','수분크림','앰플','선크림']],['메이크업',['쿠션','립틴트','아이섀도 팔레트','마스카라']],
+    ['헤어',['샴푸','헤어오일','고데기','염색약']],['향수',['니치향수','바디미스트','고체향수','디퓨저']],
+    ['네일',['젤네일 스티커','네일 영양제','큐티클 오일','네일 팁']],['맨즈',['올인원 로션','남성 선크림','왁스','면도기']] ]},
+  { id:'goods', name:'포카·굿즈', emoji:'🃏', hue:280, topics:[
+    ['아이돌 포카',['앨범 포카','럭키드로우','팬싸 포카','미공포']],['포카 꾸미기',['탑로더','포카 홀더','데코 스티커','콜렉트북']],
+    ['응원봉',['응원봉 케이스','응원봉 스트랩','배터리','데코 커버']],['굿즈 수납',['바인더','아크릴 스탠드','진열장','포카 앨범']],
+    ['캐릭터 굿즈',['키링','인형','피규어','문구']],['팬 활동',['생일카페','컵홀더','슬로건','전광판 광고']] ]},
+  { id:'food', name:'음식', emoji:'🍜', hue:25, topics:[
+    ['편의점 신상',['삼각김밥','디저트','컵라면','음료']],['디저트',['소금빵','약과','크로플','탕후루']],
+    ['배달',['치킨','마라탕','떡볶이','피자']],['홈쿡',['밀키트','에어프라이어 레시피','원팬 파스타','도시락']],
+    ['카페',['말차라떼','흑임자라떼','아메리카노','시즌 음료']],['건강식',['그릭요거트','샐러드','단백질바','곤약밥']] ]},
+  { id:'fashion', name:'패션', emoji:'👟', hue:210, topics:[
+    ['스니커즈',['러닝화','캔버스화','레트로 스니커즈','슬립온']],['아우터',['패딩','후리스','트렌치코트','바람막이']],
+    ['가방',['백팩','크로스백','에코백','토트백']],['액세서리',['모자','반지','목걸이','헤어핀']],
+    ['데일리룩',['와이드 팬츠','니트','셔츠','카고팬츠']],['시즌템',['목도리','장갑','레인부츠','선글라스']] ]},
+  { id:'tech', name:'테크', emoji:'📱', hue:190, topics:[
+    ['폰 액세서리',['케이스','맥세이프 거치대','보조배터리','필름']],['이어폰',['무선 이어폰','헤드폰','넥밴드','골전도']],
+    ['데스크셋업',['키보드','마우스','모니터암','조명']],['웨어러블',['스마트워치','스마트링','밴드','스트랩']],
+    ['생산성 앱',['메모 앱','캘린더','할일 관리','AI 도구']],['게임기기',['휴대용 콘솔','컨트롤러','게이밍 헤드셋','충전독']] ]},
+  { id:'travel', name:'여행', emoji:'✈️', hue:160, topics:[
+    ['국내 여행',['제주','강릉','부산','경주']],['해외 여행',['오사카','다낭','방콕','타이베이']],
+    ['여행 준비물',['캐리어','파우치','멀티어댑터','목베개']],['숙소',['감성 숙소','호캉스','글램핑','한옥스테이']],
+    ['액티비티',['서핑','스노보드','트레킹','스쿠버']],['당일치기',['근교 카페','꽃 축제','야경 명소','시장 투어']] ]},
+  { id:'hobby', name:'취미', emoji:'🎨', hue:50, topics:[
+    ['다꾸',['마스킹테이프','스티커','다이어리','스탬프']],['뜨개',['목도리 뜨기','인형 뜨개','가방 뜨개','코바늘']],
+    ['운동',['필라테스','러닝','클라이밍','홈트']],['독서',['소설','에세이','자기계발','웹소설']],
+    ['게임',['모바일 게임','인디 게임','협동 게임','퍼즐 게임']],['사진',['필름카메라','인생네컷','폰카 보정','디카']] ]},
+  { id:'ent', name:'엔터', emoji:'🎬', hue:0, topics:[
+    ['드라마',['로맨스','스릴러','판타지','오피스']],['예능',['연애 예능','여행 예능','서바이벌','토크쇼']],
+    ['음악',['K-POP','밴드','OST','인디']],['영화',['한국 영화','애니메이션','공포','다큐']],
+    ['웹툰',['로판','무협','일상툰','스릴러 웹툰']],['숏폼 밈',['챌린지','밈 음원','리액션','브이로그']] ]},
+  { id:'living', name:'리빙', emoji:'🏠', hue:120, topics:[
+    ['인테리어',['무드등','러그','커튼','포스터']],['청소',['무선청소기','물걸레','세제','정리함']],
+    ['주방',['에어프라이어','텀블러','수납용기','커피머신']],['침구',['베개','이불','토퍼','수면안대']],
+    ['식물',['몬스테라','스투키','허브','행잉플랜트']],['반려동물',['고양이 간식','강아지 장난감','캣타워','산책용품']] ]},
+  { id:'health', name:'건강', emoji:'💪', hue:95, topics:[
+    ['영양제',['유산균','비타민D','오메가3','마그네슘']],['다이어트',['단백질 쉐이크','식단 앱','제로음료','간헐적 단식']],
+    ['수면',['수면 앱','백색소음','아로마','수면 루틴']],['홈케어',['마사지건','폼롤러','족욕기','찜질팩']],
+    ['멘탈케어',['명상 앱','감정일기','산책','디지털 디톡스']],['구강',['전동칫솔','치실','구강세정기','가글']] ]},
+];
+const AD_EVERY = 8; // 피드 내 광고 간격
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad = n => String(n).padStart(2,'0');
+const thumbBg = h => `linear-gradient(135deg, hsl(${h} 85% 62%), hsl(${(h+40)%360} 80% 48%))`;
+
+function parse() {
+  const p = location.hash.replace(/^#/, '').split('-').filter(Boolean);
+  const cat = CATS.find(c => c.id === p[0]) || null;
+  const ti = cat && p[1] !== undefined ? Number(p[1]) : null;
+  const ii = cat && ti !== null && p[2] !== undefined ? Number(p[2]) : null;
+  return { cat, ti: cat && cat.topics[ti] ? ti : null, ii };
+}
+
+function card(rank, item) {
+  return `<a class="card" href="${item.href}">
+    <div class="rank">${pad(rank)}</div>
+    <div class="thumb" style="background:${thumbBg(item.hue)}">${item.emoji}<div class="label">${esc(item.label)}</div><div class="heart">♡</div></div>
+    <div class="meta"><div class="brand">${esc(item.brand)}</div><div class="name">${esc(item.name)}</div>${item.drill ? '<div class="more">하위 수니 보기 ›</div>' : ''}</div>
+  </a>`;
+}
+const adCard = () => `<div class="card ad-card"><div class="thumb">광고 (인피드)</div><div class="meta"><div class="brand">AD</div><div class="name">스폰서 영역</div></div></div>`;
+
+function renderGrid(items) {
+  let html = '', n = 0;
+  items.forEach((it, i) => { html += card(i + 1, it); if (++n % AD_EVERY === 0) html += adCard(); });
+  return `<div class="grid">${html}</div>`;
+}
+
+function render() {
+  const { cat, ti, ii } = parse();
+  const q = $('#q').value.trim();
+
+  $('#tabs').innerHTML = `<a href="#all" class="${!cat ? 'on' : ''}">전체</a>` +
+    CATS.map(c => `<a href="#${c.id}" class="${cat === c ? 'on' : ''}">${c.emoji} ${c.name}</a>`).join('');
+
+  const crumbs = ['<a href="#all">전체</a>'];
+  if (cat) crumbs.push(`<a href="#${cat.id}">${cat.name}</a>`);
+  if (ti !== null) crumbs.push(`<a href="#${cat.id}-${ti}">${esc(cat.topics[ti][0])}</a>`);
+  if (ii !== null && ti !== null) crumbs.push(esc(cat.topics[ti][1][ii] || ''));
+  $('#crumb').innerHTML = crumbs.join(' › ');
+
+  let title = '랭킹', sub = '오늘의 수니! 세상의 모든 순위', items = [];
+
+  if (q) {
+    title = '검색'; sub = `"${q}" 관련 수니`;
+    CATS.forEach(c => c.topics.forEach(([t, kids], i) => {
+      if (t.includes(q)) items.push({ href:`#${c.id}-${i}`, hue:c.hue, emoji:c.emoji, label:t, brand:c.name, name:`${t} 수니`, drill:true });
+      kids.forEach((k, j) => { if (k.includes(q)) items.push({ href:`#${c.id}-${i}-${j}`, hue:c.hue, emoji:c.emoji, label:k, brand:`${c.name} › ${t}`, name:k, drill:false }); });
+    }));
+  } else if (!cat) {
+    // 전체: 카테고리별 상위 주제를 라운드로빈으로 섞음
+    for (let r = 0; r < 6; r++) CATS.forEach(c => {
+      const [t] = c.topics[r];
+      items.push({ href:`#${c.id}-${r}`, hue:c.hue, emoji:c.emoji, label:t, brand:c.name, name:`${c.name} ${t} 수니`, drill:true });
+    });
+  } else if (ti === null) {
+    title = `${cat.name} 랭킹`; sub = `${cat.name}에서 지금 뜨는 수니`;
+    items = cat.topics.map(([t, kids], i) => ({ href:`#${cat.id}-${i}`, hue:cat.hue + i * 6, emoji:cat.emoji, label:t, brand:cat.name, name:`${t} — ${kids[0]} 외 ${kids.length - 1}개`, drill:true }));
+  } else if (ii === null) {
+    const [t, kids] = cat.topics[ti];
+    title = `${t} 랭킹`; sub = `${cat.name} › ${t} 수니`;
+    items = kids.map((k, j) => ({ href:`#${cat.id}-${ti}-${j}`, hue:cat.hue + j * 10, emoji:cat.emoji, label:k, brand:`${cat.name} › ${t}`, name:k, drill:false }));
+  }
+
+  $('#heroTitle').innerHTML = `${esc(title)}<span class="demo-badge">데모 · Claude 생성 예시</span>`;
+  $('#heroSub').textContent = sub;
+
+  if (cat && ti !== null && ii !== null) {
+    const name = cat.topics[ti][1][ii] || '';
+    $('#list').innerHTML = `<div class="leaf"><div class="big">${cat.emoji}</div><h2>${esc(name)} 수니</h2>
+      <p>이 단계의 하위 순위는 아직 생성하지 않았습니다. (다음 단계: Claude로 하위 주제 생성)</p>
+      <p><a href="#${cat.id}-${ti}" style="color:var(--brand);font-weight:700">‹ ${esc(cat.topics[ti][0])} 랭킹으로</a></p></div>`;
+  } else {
+    $('#list').innerHTML = items.length ? renderGrid(items) : `<div class="leaf"><h2>결과 없음</h2><p>다른 키워드로 검색해 보세요.</p></div>`;
+  }
+  window.scrollTo(0, 0);
+}
+
+window.addEventListener('hashchange', () => { $('#q').value = ''; render(); });
+$('#q').addEventListener('input', render);
+render();
+</script>
+</body>
+</html>
