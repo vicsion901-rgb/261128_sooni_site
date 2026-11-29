@@ -26,6 +26,9 @@
   .hero .wrap { height:140px; display:flex; align-items:center; gap:24px; }
   .hero h1 { margin:0; font-size:48px; font-weight:900; }
   .hero p { margin:12px 0 0; font-size:20px; color:#333; }
+  .src-badge { display:inline-block; margin-left:12px; padding:4px 10px; border-radius:6px; background:var(--brand); color:#fff; font-size:12px; font-weight:700; vertical-align:middle; }
+  .sec-title { font-size:22px; font-weight:800; margin:8px 0 6px; }
+  .sec-note { color:var(--sub); font-size:14px; margin:0 0 24px; }
   .demo-badge { display:inline-block; margin-left:12px; padding:4px 10px; border-radius:6px; background:#222; color:#fff; font-size:12px; font-weight:700; vertical-align:middle; }
 
   .ad { border:1px dashed #bbb; background:#fafafa; color:#999; display:flex; align-items:center; justify-content:center; font-size:13px; }
@@ -87,7 +90,7 @@
   <div class="gnb">
     <div class="wrap">
       <a class="cat" href="#all">☰ 카테고리</a>
-      <nav><a class="on" href="#all">랭킹</a><a>급상승</a><a>신규 수니</a><a>테마관</a><a>기획전</a><a>이벤트</a></nav>
+      <nav><a id="navRank" class="on" href="#all">랭킹</a><a id="navTrend" href="#trending">급상승</a><a>신규 수니</a><a>테마관</a><a>기획전</a><a>이벤트</a></nav>
     </div>
   </div>
 </header>
@@ -108,7 +111,7 @@
 </main>
 
 <footer>
-  <div class="wrap">수니 SOONI · 순위는 Claude가 생성한 예시이며 실제 판매량·검색량·조회수 등 지표에 근거하지 않습니다.</div>
+  <div class="wrap">수니 SOONI · 랭킹 메뉴의 순위는 Claude가 생성한 예시이며 실제 판매량·검색량·조회수 등 지표에 근거하지 않습니다. · 급상승 메뉴 Data source: Google Trends, Wikimedia Pageviews (CC0)</div>
 </footer>
 
 <script>
@@ -171,7 +174,7 @@ function parse() {
 }
 
 function card(rank, item) {
-  return `<a class="card" href="${item.href}">
+  return `<a class="card" href="${esc(item.href)}"${item.ext ? ' target="_blank" rel="noopener"' : ''}>
     <div class="rank">${pad(rank)}</div>
     <div class="thumb" style="background:${thumbBg(item.hue)}">${item.emoji}<div class="label">${esc(item.label)}</div><div class="heart">♡</div></div>
     <div class="meta"><div class="brand">${esc(item.brand)}</div><div class="name">${esc(item.name)}</div>${item.drill ? '<div class="more">하위 수니 보기 ›</div>' : ''}</div>
@@ -185,7 +188,44 @@ function renderGrid(items) {
   return `<div class="grid">${html}</div>`;
 }
 
+let TRENDS = null, TRENDS_ERR = null;
+fetch('data/trends.json', { cache: 'no-store' })
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(d => { TRENDS = d; }, e => { TRENDS_ERR = String(e.message || e); })
+  .finally(() => { if (location.hash === '#trending') render(); });
+
+const ago = iso => {
+  const m = Math.round((Date.now() - new Date(iso)) / 60000);
+  if (!(m >= 0)) return '';
+  return m < 60 ? `${m}분 전` : m < 1440 ? `${Math.round(m / 60)}시간 전` : `${Math.round(m / 1440)}일 전`;
+};
+
+function renderTrending() {
+  $('#navRank').className = ''; $('#navTrend').className = 'on';
+  $('#tabs').innerHTML = '';
+  $('#tabs').style.display = 'none';
+  $('#crumb').innerHTML = '<a href="#all">전체</a> › 급상승';
+  $('#heroTitle').innerHTML = '급상승<span class="src-badge">실제 데이터</span>';
+  if (!TRENDS) {
+    $('#heroSub').textContent = '지금 사람들이 찾는 것';
+    $('#list').innerHTML = `<div class="leaf"><h2>${TRENDS_ERR ? '데이터를 불러오지 못했습니다' : '불러오는 중…'}</h2>${TRENDS_ERR ? `<p>${esc(TRENDS_ERR)}</p>` : ''}</div>`;
+    return;
+  }
+  $('#heroSub').textContent = `지금 사람들이 찾는 것 · ${ago(TRENDS.updatedAt)} 갱신`;
+  const g = TRENDS.google, w = TRENDS.wikipedia;
+  const gItems = g.items.map(x => ({ href:`https://search.naver.com/search.naver?query=${encodeURIComponent(x.keyword)}`, ext:true, hue:345, emoji:'🔥', label:x.keyword, brand:`Google 트렌드 · ${ago(x.startedAt)}`, name:x.keyword }));
+  const wItems = w.items.map(x => ({ href:x.url, ext:true, hue:215, emoji:'📖', label:x.title, brand:`위키백과 · ${w.date}`, name:x.title }));
+  const section = (t, note, arr, err) => `<h2 class="sec-title">${t}</h2><p class="sec-note">${note}</p>` +
+    (arr.length ? renderGrid(arr) : `<div class="leaf"><p>${err ? '지금은 이 출처를 불러올 수 없습니다.' : '표시할 항목이 없습니다.'}</p></div>`);
+  $('#list').innerHTML =
+    section('지금 뜨는 검색어', 'Data source: Google Trends (대한민국) · 평소보다 검색이 급증한 순서. 누르면 네이버 검색으로 이동합니다.', gItems, g.error) +
+    section('새로 관심이 몰린 주제', '위키백과(한국어) 어제 조회 상위 중 일주일 전 상위권에 없던 문서 · Wikimedia Pageviews (CC0)', wItems, w.error);
+}
+
 function render() {
+  if (location.hash === '#trending' && !$('#q').value.trim()) { renderTrending(); window.scrollTo(0, 0); return; }
+  $('#navRank').className = 'on'; $('#navTrend').className = '';
+  $('#tabs').style.display = '';
   const { cat, ti, ii } = parse();
   const q = $('#q').value.trim();
 
