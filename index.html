@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>수니 SOONI — 세상의 모든 순위</title>
+<title>수니 SOONI — 내 모든 순위</title>
 <style>
   :root { --brand:#ff5a7a; --brand-soft:#ffe8ee; --ink:#1d1d1f; --sub:#6b6b70; --line:#e4e4e8; --bg:#fff; }
   * { box-sizing:border-box; }
@@ -99,7 +99,7 @@
   <div class="wrap">
     <div>
       <h1 id="heroTitle">랭킹<span class="demo-badge">데모 · Claude 생성 예시</span></h1>
-      <p id="heroSub">오늘의 수니! 세상의 모든 순위</p>
+      <p id="heroSub">나만의 수니! 내 모든 순위</p>
     </div>
   </div>
 </section>
@@ -238,7 +238,7 @@ function render() {
   if (ii !== null && ti !== null) crumbs.push(esc(cat.topics[ti][1][ii] || ''));
   $('#crumb').innerHTML = crumbs.join(' › ');
 
-  let title = '랭킹', sub = '오늘의 수니! 세상의 모든 순위', items = [];
+  let title = '랭킹', sub = '나만의 수니! 내 모든 순위', items = [];
 
   if (q) {
     title = '검색'; sub = `"${q}" 관련 수니`;
