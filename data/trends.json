@@ -1,100 +1,100 @@
 {
-  "updatedAt": "2026-12-01T16:03:56.545Z",
+  "updatedAt": "2026-12-02T15:07:51.327Z",
   "google": {
     "items": [
       {
-        "keyword": "김원중",
-        "startedAt": "2026-12-01T15:00:00.000Z"
+        "keyword": "삼성디스플레이",
+        "startedAt": "2026-12-02T13:40:00.000Z"
       },
       {
-        "keyword": "금융 거래",
-        "startedAt": "2026-12-01T14:40:00.000Z"
+        "keyword": "박보검",
+        "startedAt": "2026-12-02T13:20:00.000Z"
       },
       {
-        "keyword": "youtube recap",
-        "startedAt": "2026-12-01T14:30:00.000Z"
+        "keyword": "파울루 벤투",
+        "startedAt": "2026-12-02T12:40:00.000Z"
       },
       {
-        "keyword": "대전 칼부림",
-        "startedAt": "2026-12-01T13:30:00.000Z"
+        "keyword": "베스티",
+        "startedAt": "2026-12-02T12:40:00.000Z"
       },
       {
-        "keyword": "fifa",
-        "startedAt": "2026-12-01T13:00:00.000Z"
+        "keyword": "박윤영",
+        "startedAt": "2026-12-02T12:40:00.000Z"
       },
       {
-        "keyword": "스페이스x",
-        "startedAt": "2026-12-01T12:50:00.000Z"
+        "keyword": "spotify wrapped",
+        "startedAt": "2026-12-02T12:20:00.000Z"
       },
       {
-        "keyword": "김우빈",
-        "startedAt": "2026-12-01T12:30:00.000Z"
+        "keyword": "가결",
+        "startedAt": "2026-12-02T12:10:00.000Z"
       },
       {
-        "keyword": "일산",
-        "startedAt": "2026-12-01T12:20:00.000Z"
+        "keyword": "fc 서울 대 멜버른 빅토리 순위",
+        "startedAt": "2026-12-02T12:00:00.000Z"
       },
       {
-        "keyword": "지 창욱 김지원",
-        "startedAt": "2026-12-01T12:10:00.000Z"
+        "keyword": "안젤리나 졸리",
+        "startedAt": "2026-12-02T11:30:00.000Z"
       },
       {
-        "keyword": "박진영",
-        "startedAt": "2026-12-01T11:50:00.000Z"
+        "keyword": "acl two",
+        "startedAt": "2026-12-02T11:00:00.000Z"
       }
     ],
     "error": null
   },
   "wikipedia": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "items": [
+      {
+        "title": "남경주",
+        "url": "https://ko.wikipedia.org/wiki/%EB%82%A8%EA%B2%BD%EC%A3%BC"
+      },
+      {
+        "title": "행사:2026년 위키미디어 송년회",
+        "url": "https://ko.wikipedia.org/wiki/%ED%96%89%EC%82%AC%3A2026%EB%85%84_%EC%9C%84%ED%82%A4%EB%AF%B8%EB%94%94%EC%96%B4_%EC%86%A1%EB%85%84%ED%9A%8C"
+      },
       {
         "title": "이해욱 (1968년)",
         "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%95%B4%EC%9A%B1_(1968%EB%85%84)"
+      },
+      {
+        "title": "워렌 버핏",
+        "url": "https://ko.wikipedia.org/wiki/%EC%9B%8C%EB%A0%8C_%EB%B2%84%ED%95%8F"
       },
       {
         "title": "DL그룹",
         "url": "https://ko.wikipedia.org/wiki/DL%EA%B7%B8%EB%A3%B9"
       },
       {
-        "title": "장미화 (가수)",
-        "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EB%AF%B8%ED%99%94_(%EA%B0%80%EC%88%98)"
+        "title": "김보규",
+        "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EB%B3%B4%EA%B7%9C"
       },
       {
-        "title": "네이트",
-        "url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EC%9D%B4%ED%8A%B8"
+        "title": "김병준 (1954년)",
+        "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EB%B3%91%EC%A4%80_(1954%EB%85%84)"
       },
       {
-        "title": "남경필",
-        "url": "https://ko.wikipedia.org/wiki/%EB%82%A8%EA%B2%BD%ED%95%84"
-      },
-      {
-        "title": "임지호",
-        "url": "https://ko.wikipedia.org/wiki/%EC%9E%84%EC%A7%80%ED%98%B8"
-      },
-      {
-        "title": "남경주",
-        "url": "https://ko.wikipedia.org/wiki/%EB%82%A8%EA%B2%BD%EC%A3%BC"
-      },
-      {
-        "title": "채영인",
-        "url": "https://ko.wikipedia.org/wiki/%EC%B1%84%EC%98%81%EC%9D%B8"
+        "title": "MLBPARK",
+        "url": "https://ko.wikipedia.org/wiki/MLBPARK"
       },
       {
         "title": "지수 (가수)",
         "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%EC%88%98_(%EA%B0%80%EC%88%98)"
       },
       {
-        "title": "주일석",
-        "url": "https://ko.wikipedia.org/wiki/%EC%A3%BC%EC%9D%BC%EC%84%9D"
+        "title": "나미애",
+        "url": "https://ko.wikipedia.org/wiki/%EB%82%98%EB%AF%B8%EC%95%A0"
       },
       {
-        "title": "박정운",
-        "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%EC%A0%95%EC%9A%B4"
+        "title": "서울대학교 사범대학 부설초등학교",
+        "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EB%8C%80%ED%95%99%EA%B5%90_%EC%82%AC%EB%B2%94%EB%8C%80%ED%95%99_%EB%B6%80%EC%84%A4%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90"
       },
       {
-        "title": "DL이앤씨",
-        "url": "https://ko.wikipedia.org/wiki/DL%EC%9D%B4%EC%95%A4%EC%94%A8"
+        "title": "김정은",
+        "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%A0%95%EC%9D%80"
       }
     ],
     "error": null
