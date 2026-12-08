@@ -1,56 +1,68 @@
 {
-  "updatedAt": "2026-12-07T13:22:37.099Z",
+  "updatedAt": "2026-12-08T04:22:57.528Z",
   "google": {
     "items": [
       {
-        "keyword": "김세의",
-        "startedAt": "2026-12-07T12:10:00.000Z"
+        "keyword": "백지연",
+        "startedAt": "2026-12-08T03:20:00.000Z"
       },
       {
-        "keyword": "tesla",
-        "startedAt": "2026-12-07T12:10:00.000Z"
+        "keyword": "여자 농구",
+        "startedAt": "2026-12-08T03:10:00.000Z"
       },
       {
-        "keyword": "bangladesh vs south africa",
-        "startedAt": "2026-12-07T11:50:00.000Z"
+        "keyword": "이정효",
+        "startedAt": "2026-12-08T03:00:00.000Z"
       },
       {
-        "keyword": "눈",
-        "startedAt": "2026-12-07T11:40:00.000Z"
+        "keyword": "피겨스케이팅",
+        "startedAt": "2026-12-08T03:00:00.000Z"
       },
       {
-        "keyword": "두번째 시그널",
-        "startedAt": "2026-12-07T11:40:00.000Z"
+        "keyword": "한경",
+        "startedAt": "2026-12-08T02:50:00.000Z"
       },
       {
-        "keyword": "백상아리",
-        "startedAt": "2026-12-07T11:40:00.000Z"
+        "keyword": "김성근",
+        "startedAt": "2026-12-08T02:50:00.000Z"
       },
       {
-        "keyword": "최동석",
-        "startedAt": "2026-12-07T11:30:00.000Z"
+        "keyword": "고고카레",
+        "startedAt": "2026-12-08T02:50:00.000Z"
       },
       {
-        "keyword": "이건재",
-        "startedAt": "2026-12-07T11:20:00.000Z"
+        "keyword": "박인비",
+        "startedAt": "2026-12-08T02:30:00.000Z"
       },
       {
-        "keyword": "비행",
-        "startedAt": "2026-12-07T11:10:00.000Z"
+        "keyword": "이혜영",
+        "startedAt": "2026-12-08T01:50:00.000Z"
       },
       {
-        "keyword": "김용하",
-        "startedAt": "2026-12-07T11:10:00.000Z"
+        "keyword": "복권",
+        "startedAt": "2026-12-08T01:50:00.000Z"
       }
     ],
     "error": null
   },
   "wikipedia": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "items": [
+      {
+        "title": "이문수 (배우)",
+        "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%AC%B8%EC%88%98_(%EB%B0%B0%EC%9A%B0)"
+      },
       {
         "title": "이호재 (배우)",
         "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%98%B8%EC%9E%AC_(%EB%B0%B0%EC%9A%B0)"
+      },
+      {
+        "title": "오대양 집단 자살 사건",
+        "url": "https://ko.wikipedia.org/wiki/%EC%98%A4%EB%8C%80%EC%96%91_%EC%A7%91%EB%8B%A8_%EC%9E%90%EC%82%B4_%EC%82%AC%EA%B1%B4"
+      },
+      {
+        "title": "수현 (배우)",
+        "url": "https://ko.wikipedia.org/wiki/%EC%88%98%ED%98%84_(%EB%B0%B0%EC%9A%B0)"
       },
       {
         "title": "오세훈",
@@ -61,40 +73,28 @@
         "url": "https://ko.wikipedia.org/wiki/%EC%95%8C%EC%B2%9C"
       },
       {
-        "title": "수현 (배우)",
-        "url": "https://ko.wikipedia.org/wiki/%EC%88%98%ED%98%84_(%EB%B0%B0%EC%9A%B0)"
+        "title": "야별초",
+        "url": "https://ko.wikipedia.org/wiki/%EC%95%BC%EB%B3%84%EC%B4%88"
       },
       {
-        "title": "설인귀",
-        "url": "https://ko.wikipedia.org/wiki/%EC%84%A4%EC%9D%B8%EA%B7%80"
+        "title": "이현경 (배우)",
+        "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%98%84%EA%B2%BD_(%EB%B0%B0%EC%9A%B0)"
       },
       {
-        "title": "홀로코스트",
-        "url": "https://ko.wikipedia.org/wiki/%ED%99%80%EB%A1%9C%EC%BD%94%EC%8A%A4%ED%8A%B8"
+        "title": "권해효",
+        "url": "https://ko.wikipedia.org/wiki/%EA%B6%8C%ED%95%B4%ED%9A%A8"
       },
       {
-        "title": "신의 구슬",
-        "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EC%9D%98_%EA%B5%AC%EC%8A%AC"
+        "title": "정윤희",
+        "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EC%9C%A4%ED%9D%AC"
       },
       {
-        "title": "김남일",
-        "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EB%82%A8%EC%9D%BC"
+        "title": "다키가와 크리스텔",
+        "url": "https://ko.wikipedia.org/wiki/%EB%8B%A4%ED%82%A4%EA%B0%80%EC%99%80_%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%85%94"
       },
       {
-        "title": "김보민",
-        "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EB%B3%B4%EB%AF%BC"
-      },
-      {
-        "title": "연인 (2004년 영화)",
-        "url": "https://ko.wikipedia.org/wiki/%EC%97%B0%EC%9D%B8_(2004%EB%85%84_%EC%98%81%ED%99%94)"
-      },
-      {
-        "title": "매염방",
-        "url": "https://ko.wikipedia.org/wiki/%EB%A7%A4%EC%97%BC%EB%B0%A9"
-      },
-      {
-        "title": "김소은",
-        "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%86%8C%EC%9D%80"
+        "title": "구자욱",
+        "url": "https://ko.wikipedia.org/wiki/%EA%B5%AC%EC%9E%90%EC%9A%B1"
       }
     ],
     "error": null
