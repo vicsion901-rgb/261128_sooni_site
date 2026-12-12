@@ -1,100 +1,100 @@
 {
-  "updatedAt": "2026-12-11T23:28:44.830Z",
+  "updatedAt": "2026-12-12T14:47:14.837Z",
   "google": {
     "items": [
       {
-        "keyword": "필라델피아 반도체 지수",
-        "startedAt": "2026-12-11T22:10:00.000Z"
+        "keyword": "도르트문트 대 아우크스부르크",
+        "startedAt": "2026-12-12T13:40:00.000Z"
       },
       {
-        "keyword": "gpt 6.3",
-        "startedAt": "2026-12-11T22:10:00.000Z"
+        "keyword": "아버지",
+        "startedAt": "2026-12-12T13:40:00.000Z"
       },
       {
-        "keyword": "심진화",
-        "startedAt": "2026-12-11T22:10:00.000Z"
+        "keyword": "대장동",
+        "startedAt": "2026-12-12T13:30:00.000Z"
       },
       {
-        "keyword": "이영애",
-        "startedAt": "2026-12-11T22:00:00.000Z"
+        "keyword": "고덕국제신도시",
+        "startedAt": "2026-12-12T13:00:00.000Z"
       },
       {
-        "keyword": "손예진",
-        "startedAt": "2026-12-11T21:40:00.000Z"
+        "keyword": "persija jakarta vs bali united",
+        "startedAt": "2026-12-12T13:00:00.000Z"
       },
       {
-        "keyword": "국가유공자",
-        "startedAt": "2026-12-11T21:40:00.000Z"
+        "keyword": "서은수",
+        "startedAt": "2026-12-12T12:50:00.000Z"
       },
       {
-        "keyword": "배당",
-        "startedAt": "2026-12-11T21:30:00.000Z"
+        "keyword": "기프트",
+        "startedAt": "2026-12-12T12:20:00.000Z"
       },
       {
-        "keyword": "황희찬",
-        "startedAt": "2026-12-11T21:20:00.000Z"
+        "keyword": "로또",
+        "startedAt": "2026-12-12T11:40:00.000Z"
       },
       {
-        "keyword": "사기",
-        "startedAt": "2026-12-11T21:20:00.000Z"
+        "keyword": "이하늬",
+        "startedAt": "2026-12-12T11:40:00.000Z"
       },
       {
-        "keyword": "휘발유",
-        "startedAt": "2026-12-11T21:00:00.000Z"
+        "keyword": "cuaca besok",
+        "startedAt": "2026-12-12T11:40:00.000Z"
       }
     ],
     "error": null
   },
   "wikipedia": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "items": [
       {
-        "title": "조창조",
-        "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%B0%BD%EC%A1%B0"
+        "title": "안귀령",
+        "url": "https://ko.wikipedia.org/wiki/%EC%95%88%EA%B7%80%EB%A0%B9"
+      },
+      {
+        "title": "강유정 (1975년)",
+        "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%EC%9C%A0%EC%A0%95_(1975%EB%85%84)"
       },
       {
         "title": "에펨코리아",
         "url": "https://ko.wikipedia.org/wiki/%EC%97%90%ED%8E%A8%EC%BD%94%EB%A6%AC%EC%95%84"
       },
       {
-        "title": "이종임",
-        "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%A2%85%EC%9E%84"
-      },
-      {
-        "title": "김예지 (1980년)",
-        "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%98%88%EC%A7%80_(1980%EB%85%84)"
-      },
-      {
-        "title": "전용기",
-        "url": "https://ko.wikipedia.org/wiki/%EC%A0%84%EC%9A%A9%EA%B8%B0"
-      },
-      {
-        "title": "국회방송",
-        "url": "https://ko.wikipedia.org/wiki/%EA%B5%AD%ED%9A%8C%EB%B0%A9%EC%86%A1"
-      },
-      {
         "title": "천대엽",
         "url": "https://ko.wikipedia.org/wiki/%EC%B2%9C%EB%8C%80%EC%97%BD"
       },
       {
-        "title": "최승호 (언론인)",
-        "url": "https://ko.wikipedia.org/wiki/%EC%B5%9C%EC%8A%B9%ED%98%B8_(%EC%96%B8%EB%A1%A0%EC%9D%B8)"
+        "title": "류현진",
+        "url": "https://ko.wikipedia.org/wiki/%EB%A5%98%ED%98%84%EC%A7%84"
       },
       {
-        "title": "진종오",
-        "url": "https://ko.wikipedia.org/wiki/%EC%A7%84%EC%A2%85%EC%98%A4"
-      },
-      {
-        "title": "채현일",
-        "url": "https://ko.wikipedia.org/wiki/%EC%B1%84%ED%98%84%EC%9D%BC"
+        "title": "조창조",
+        "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%B0%BD%EC%A1%B0"
       },
       {
         "title": "정윤희",
         "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EC%9C%A4%ED%9D%AC"
       },
       {
-        "title": "정춘생",
-        "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EC%B6%98%EC%83%9D"
+        "title": "김형연",
+        "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%ED%98%95%EC%97%B0"
+      },
+      {
+        "title": "곽상언",
+        "url": "https://ko.wikipedia.org/wiki/%EA%B3%BD%EC%83%81%EC%96%B8"
+      },
+      {
+        "title": "남영호 침몰 사고",
+        "url": "https://ko.wikipedia.org/wiki/%EB%82%A8%EC%98%81%ED%98%B8_%EC%B9%A8%EB%AA%B0_%EC%82%AC%EA%B3%A0"
+      },
+      {
+        "title": "차준환",
+        "url": "https://ko.wikipedia.org/wiki/%EC%B0%A8%EC%A4%80%ED%99%98"
+      },
+      {
+        "title": "김예지 (1980년)",
+        "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%98%88%EC%A7%80_(1980%EB%85%84)"
       }
     ],
     "error": null
