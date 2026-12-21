@@ -1,100 +1,88 @@
 {
-  "updatedAt": "2026-12-21T15:16:46.000Z",
+  "updatedAt": "2026-12-21T22:39:48.994Z",
   "google": {
     "items": [
       {
-        "keyword": "버거킹",
-        "startedAt": "2026-12-21T14:10:00.000Z"
+        "keyword": "엔비디아 주가",
+        "startedAt": "2026-12-21T21:20:00.000Z"
       },
       {
-        "keyword": "골드만삭스",
-        "startedAt": "2026-12-21T13:50:00.000Z"
+        "keyword": "sk하이닉스",
+        "startedAt": "2026-12-21T21:10:00.000Z"
       },
       {
-        "keyword": "김연아",
-        "startedAt": "2026-12-21T13:50:00.000Z"
+        "keyword": "전청조",
+        "startedAt": "2026-12-21T21:10:00.000Z"
       },
       {
-        "keyword": "이시아",
-        "startedAt": "2026-12-21T13:50:00.000Z"
+        "keyword": "손흥민",
+        "startedAt": "2026-12-21T21:00:00.000Z"
       },
       {
-        "keyword": "오영준",
-        "startedAt": "2026-12-21T13:40:00.000Z"
+        "keyword": "한화오션",
+        "startedAt": "2026-12-21T21:00:00.000Z"
       },
       {
-        "keyword": "말자쇼",
-        "startedAt": "2026-12-21T13:10:00.000Z"
+        "keyword": "premier league",
+        "startedAt": "2026-12-21T20:50:00.000Z"
       },
       {
-        "keyword": "술",
-        "startedAt": "2026-12-21T12:40:00.000Z"
-      },
-      {
-        "keyword": "셀트리온",
-        "startedAt": "2026-12-21T12:30:00.000Z"
-      },
-      {
-        "keyword": "대한민국 과학기술정보통신부",
-        "startedAt": "2026-12-21T12:30:00.000Z"
-      },
-      {
-        "keyword": "농구",
-        "startedAt": "2026-12-21T12:10:00.000Z"
+        "keyword": "서장훈",
+        "startedAt": "2026-12-21T20:20:00.000Z"
       }
     ],
     "error": null
   },
   "wikipedia": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "items": [
       {
         "title": "측천무후",
         "url": "https://ko.wikipedia.org/wiki/%EC%B8%A1%EC%B2%9C%EB%AC%B4%ED%9B%84"
       },
       {
-        "title": "조수미",
-        "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%88%98%EB%AF%B8"
+        "title": "당 고종",
+        "url": "https://ko.wikipedia.org/wiki/%EB%8B%B9_%EA%B3%A0%EC%A2%85"
       },
       {
-        "title": "강소라",
-        "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%EC%86%8C%EB%9D%BC"
-      },
-      {
-        "title": "선우정아",
-        "url": "https://ko.wikipedia.org/wiki/%EC%84%A0%EC%9A%B0%EC%A0%95%EC%95%84"
+        "title": "김인문",
+        "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%9D%B8%EB%AC%B8"
       },
       {
         "title": "장한나",
         "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%ED%95%9C%EB%82%98"
       },
       {
-        "title": "리치 (가수)",
-        "url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EC%B9%98_(%EA%B0%80%EC%88%98)"
+        "title": "강소라",
+        "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%EC%86%8C%EB%9D%BC"
       },
       {
-        "title": "김혜자",
-        "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%ED%98%9C%EC%9E%90"
+        "title": "김호령",
+        "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%ED%98%B8%EB%A0%B9"
       },
       {
         "title": "솔비",
         "url": "https://ko.wikipedia.org/wiki/%EC%86%94%EB%B9%84"
       },
       {
-        "title": "전인화",
-        "url": "https://ko.wikipedia.org/wiki/%EC%A0%84%EC%9D%B8%ED%99%94"
+        "title": "문희옥",
+        "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%9D%AC%EC%98%A5"
+      },
+      {
+        "title": "리치 (가수)",
+        "url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EC%B9%98_(%EA%B0%80%EC%88%98)"
+      },
+      {
+        "title": "선우정아",
+        "url": "https://ko.wikipedia.org/wiki/%EC%84%A0%EC%9A%B0%EC%A0%95%EC%95%84"
       },
       {
         "title": "당나라",
         "url": "https://ko.wikipedia.org/wiki/%EB%8B%B9%EB%82%98%EB%9D%BC"
       },
       {
-        "title": "소향",
-        "url": "https://ko.wikipedia.org/wiki/%EC%86%8C%ED%96%A5"
-      },
-      {
-        "title": "강승원 (음악인)",
-        "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%EC%8A%B9%EC%9B%90_(%EC%9D%8C%EC%95%85%EC%9D%B8)"
+        "title": "프레시 (영화)",
+        "url": "https://ko.wikipedia.org/wiki/%ED%94%84%EB%A0%88%EC%8B%9C_(%EC%98%81%ED%99%94)"
       }
     ],
     "error": null
