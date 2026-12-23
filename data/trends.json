@@ -1,100 +1,100 @@
 {
-  "updatedAt": "2026-12-22T23:05:17.546Z",
+  "updatedAt": "2026-12-23T05:59:06.520Z",
   "google": {
     "items": [
       {
-        "keyword": "필라델피아 반도체 지수",
-        "startedAt": "2026-12-22T22:00:00.000Z"
+        "keyword": "김용빈",
+        "startedAt": "2026-12-23T04:50:00.000Z"
       },
       {
-        "keyword": "농협",
-        "startedAt": "2026-12-22T21:50:00.000Z"
+        "keyword": "충남혁신도시",
+        "startedAt": "2026-12-23T04:40:00.000Z"
       },
       {
-        "keyword": "추미애",
-        "startedAt": "2026-12-22T21:50:00.000Z"
+        "keyword": "요나단 페라 자",
+        "startedAt": "2026-12-23T04:30:00.000Z"
       },
       {
-        "keyword": "디지털타임스",
-        "startedAt": "2026-12-22T21:50:00.000Z"
+        "keyword": "김주원",
+        "startedAt": "2026-12-23T04:20:00.000Z"
       },
       {
-        "keyword": "대구광역시",
-        "startedAt": "2026-12-22T21:40:00.000Z"
+        "keyword": "경남신문",
+        "startedAt": "2026-12-23T04:20:00.000Z"
       },
       {
-        "keyword": "inter vs lazio",
-        "startedAt": "2026-12-22T21:20:00.000Z"
+        "keyword": "에어서울",
+        "startedAt": "2026-12-23T04:20:00.000Z"
       },
       {
-        "keyword": "연금",
-        "startedAt": "2026-12-22T21:10:00.000Z"
+        "keyword": "범죄",
+        "startedAt": "2026-12-23T04:10:00.000Z"
       },
       {
-        "keyword": "돼지",
-        "startedAt": "2026-12-22T20:30:00.000Z"
+        "keyword": "안경",
+        "startedAt": "2026-12-23T03:50:00.000Z"
       },
       {
-        "keyword": "스페이스x 주가",
-        "startedAt": "2026-12-22T20:20:00.000Z"
+        "keyword": "전남대",
+        "startedAt": "2026-12-23T03:40:00.000Z"
       },
       {
-        "keyword": "중앙일보",
-        "startedAt": "2026-12-22T20:10:00.000Z"
+        "keyword": "반지",
+        "startedAt": "2026-12-23T03:40:00.000Z"
       }
     ],
     "error": null
   },
   "wikipedia": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "items": [
-      {
-        "title": "측천무후",
-        "url": "https://ko.wikipedia.org/wiki/%EC%B8%A1%EC%B2%9C%EB%AC%B4%ED%9B%84"
-      },
       {
         "title": "동지",
         "url": "https://ko.wikipedia.org/wiki/%EB%8F%99%EC%A7%80"
       },
       {
-        "title": "당 고종",
-        "url": "https://ko.wikipedia.org/wiki/%EB%8B%B9_%EA%B3%A0%EC%A2%85"
+        "title": "정유미 (1983년)",
+        "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EC%9C%A0%EB%AF%B8_(1983%EB%85%84)"
       },
       {
-        "title": "김정주 (기업인)",
-        "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%A0%95%EC%A3%BC_(%EA%B8%B0%EC%97%85%EC%9D%B8)"
+        "title": "에일리",
+        "url": "https://ko.wikipedia.org/wiki/%EC%97%90%EC%9D%BC%EB%A6%AC"
       },
       {
-        "title": "장한나",
-        "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%ED%95%9C%EB%82%98"
+        "title": "정유미 (1984년)",
+        "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EC%9C%A0%EB%AF%B8_(1984%EB%85%84)"
+      },
+      {
+        "title": "이언주",
+        "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%96%B8%EC%A3%BC"
       },
       {
         "title": "최민희 (1960년)",
         "url": "https://ko.wikipedia.org/wiki/%EC%B5%9C%EB%AF%BC%ED%9D%AC_(1960%EB%85%84)"
       },
       {
-        "title": "김인문",
-        "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%9D%B8%EB%AC%B8"
+        "title": "측천무후",
+        "url": "https://ko.wikipedia.org/wiki/%EC%B8%A1%EC%B2%9C%EB%AC%B4%ED%9B%84"
       },
       {
-        "title": "박동원",
-        "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%EB%8F%99%EC%9B%90"
+        "title": "헨리 (가수)",
+        "url": "https://ko.wikipedia.org/wiki/%ED%97%A8%EB%A6%AC_(%EA%B0%80%EC%88%98)"
       },
       {
-        "title": "당 태종",
-        "url": "https://ko.wikipedia.org/wiki/%EB%8B%B9_%ED%83%9C%EC%A2%85"
-      },
-      {
-        "title": "사공성근",
-        "url": "https://ko.wikipedia.org/wiki/%EC%82%AC%EA%B3%B5%EC%84%B1%EA%B7%BC"
-      },
-      {
-        "title": "김동춘",
-        "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EB%8F%99%EC%B6%98"
+        "title": "솔비",
+        "url": "https://ko.wikipedia.org/wiki/%EC%86%94%EB%B9%84"
       },
       {
         "title": "강소라",
         "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%EC%86%8C%EB%9D%BC"
+      },
+      {
+        "title": "장한나",
+        "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%ED%95%9C%EB%82%98"
+      },
+      {
+        "title": "김무성",
+        "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EB%AC%B4%EC%84%B1"
       }
     ],
     "error": null
