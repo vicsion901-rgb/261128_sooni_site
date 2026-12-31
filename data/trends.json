@@ -1,92 +1,100 @@
 {
-  "updatedAt": "2026-12-30T23:37:50.614Z",
+  "updatedAt": "2026-12-31T06:19:35.187Z",
   "google": {
     "items": [
       {
-        "keyword": "기초노령연금",
-        "startedAt": "2026-12-30T22:30:00.000Z"
+        "keyword": "이서진",
+        "startedAt": "2026-12-31T05:10:00.000Z"
       },
       {
-        "keyword": "롯데마트",
-        "startedAt": "2026-12-30T22:30:00.000Z"
+        "keyword": "담보 대출",
+        "startedAt": "2026-12-31T05:10:00.000Z"
       },
       {
-        "keyword": "vix",
-        "startedAt": "2026-12-30T22:30:00.000Z"
+        "keyword": "골프장",
+        "startedAt": "2026-12-31T04:50:00.000Z"
       },
       {
-        "keyword": "제시 린가드",
-        "startedAt": "2026-12-30T22:20:00.000Z"
+        "keyword": "삼성 갤럭시 z 시리즈",
+        "startedAt": "2026-12-31T04:40:00.000Z"
       },
       {
-        "keyword": "ipswich town vs chelsea",
-        "startedAt": "2026-12-30T22:20:00.000Z"
+        "keyword": "t1",
+        "startedAt": "2026-12-31T04:40:00.000Z"
       },
       {
-        "keyword": "알렉산더 왕",
-        "startedAt": "2026-12-30T22:20:00.000Z"
+        "keyword": "한국투자공사",
+        "startedAt": "2026-12-31T04:30:00.000Z"
       },
       {
-        "keyword": "날씨",
-        "startedAt": "2026-12-30T22:00:00.000Z"
+        "keyword": "최가온",
+        "startedAt": "2026-12-31T04:30:00.000Z"
       },
       {
-        "keyword": "부산 도시철도",
-        "startedAt": "2026-12-30T22:00:00.000Z"
+        "keyword": "광고",
+        "startedAt": "2026-12-31T04:30:00.000Z"
+      },
+      {
+        "keyword": "미사일",
+        "startedAt": "2026-12-31T04:30:00.000Z"
+      },
+      {
+        "keyword": "기상청",
+        "startedAt": "2026-12-31T04:30:00.000Z"
       }
     ],
     "error": null
   },
   "wikipedia": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "items": [
       {
-        "title": "쿠바",
-        "url": "https://ko.wikipedia.org/wiki/%EC%BF%A0%EB%B0%94"
+        "title": "이지요",
+        "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%A7%80%EC%9A%94"
       },
       {
         "title": "정대선 (기업인)",
         "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EB%8C%80%EC%84%A0_(%EA%B8%B0%EC%97%85%EC%9D%B8)"
       },
       {
-        "title": "김진수 (축구 선수)",
-        "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%A7%84%EC%88%98_(%EC%B6%95%EA%B5%AC_%EC%84%A0%EC%88%98)"
+        "title": "가인",
+        "url": "https://ko.wikipedia.org/wiki/%EA%B0%80%EC%9D%B8"
       },
       {
-        "title": "노종면",
-        "url": "https://ko.wikipedia.org/wiki/%EB%85%B8%EC%A2%85%EB%A9%B4"
+        "title": "쿠바",
+        "url": "https://ko.wikipedia.org/wiki/%EC%BF%A0%EB%B0%94"
       },
       {
-        "title": "러브 액츄얼리",
-        "url": "https://ko.wikipedia.org/wiki/%EB%9F%AC%EB%B8%8C_%EC%95%A1%EC%B8%84%EC%96%BC%EB%A6%AC"
-      },
-      {
-        "title": "김원희",
-        "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%9B%90%ED%9D%AC"
+        "title": "이정현 (법조인)",
+        "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%A0%95%ED%98%84_(%EB%B2%95%EC%A1%B0%EC%9D%B8)"
       },
       {
         "title": "정계선",
         "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EA%B3%84%EC%84%A0"
       },
       {
-        "title": "쥐꼬리망초",
-        "url": "https://ko.wikipedia.org/wiki/%EC%A5%90%EA%BC%AC%EB%A6%AC%EB%A7%9D%EC%B4%88"
-      },
-      {
-        "title": "리사 (태국의 가수)",
-        "url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EC%82%AC_(%ED%83%9C%EA%B5%AD%EC%9D%98_%EA%B0%80%EC%88%98)"
-      },
-      {
-        "title": "미국-쿠바 관계",
-        "url": "https://ko.wikipedia.org/wiki/%EB%AF%B8%EA%B5%AD-%EC%BF%A0%EB%B0%94_%EA%B4%80%EA%B3%84"
+        "title": "김의겸",
+        "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%9D%98%EA%B2%B8"
       },
       {
         "title": "정몽우",
         "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EB%AA%BD%EC%9A%B0"
       },
       {
-        "title": "김영희 (희극인)",
-        "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%98%81%ED%9D%AC_(%ED%9D%AC%EA%B7%B9%EC%9D%B8)"
+        "title": "김경화 (방송인)",
+        "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EA%B2%BD%ED%99%94_(%EB%B0%A9%EC%86%A1%EC%9D%B8)"
+      },
+      {
+        "title": "버닝썬 게이트",
+        "url": "https://ko.wikipedia.org/wiki/%EB%B2%84%EB%8B%9D%EC%8D%AC_%EA%B2%8C%EC%9D%B4%ED%8A%B8"
+      },
+      {
+        "title": "9·11 테러",
+        "url": "https://ko.wikipedia.org/wiki/9%C2%B711_%ED%85%8C%EB%9F%AC"
+      },
+      {
+        "title": "함은정",
+        "url": "https://ko.wikipedia.org/wiki/%ED%95%A8%EC%9D%80%EC%A0%95"
       }
     ],
     "error": null
